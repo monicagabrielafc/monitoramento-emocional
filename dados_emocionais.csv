@@ -1,0 +1,8 @@
+data,hora_dormir,hora_acordar,horas_sono,bem,felicidade,energia,estresse,irritabilidade,ansiedade,medicacoes,nao_tomou,score,estado
+31/03/2026,01:30:00,12:15:00,10.75,3,0,8,1,4,8,Lítio e Mirtazapina,Lítio,-0.08,Instável
+29/03/2026,02:00:00,10:30:00,8.5,8,1,9,3,4,2,Lítio e Mirtazapina,,3.75,Estável
+25/03/2026,02:00:00,07:00:00,5.0,8,0,9,2,4,5,Lítio e Mirtazapina,,1.83,Alerta (alta energia + pouco sono)
+02/04/2026,01:30:00,11:45:00,10.25,4,0,7,2,4,5,Lítio e Mirtazapina,Lítio,0.58,Atenção
+03/04/2026,01:00:00,07:15:00,6.25,6,1,5,3,3,8,Lítio e Mirtazapina,Lítio,-0.42,Alerta
+04/04/2026,01:00:00,12:00:00,11.0,6,1,7,5,7,8,Lítio e Mirtazapina,Lítio,-2.17,Crítico
+05/04/2026,23:00:00,07:00:00,8.0,8,5,5,5,5,5,,,1.75,Estável
